@@ -1,0 +1,32 @@
+fastapi
+uvicorn[standard]
+numpy
+hnswlib
+sqlalchemy[asyncio]
+pydantic
+pydantic-settings
+gunicorn
+alembic
+requests
+# Phase 3: Security & Auth
+# (no new packages — uses stdlib secrets + FastAPI built-ins)
+# Phase 4: Observability
+structlog
+prometheus_client
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-sqlalchemy
+opentelemetry-exporter-otlp-proto-http
+# Phase 5: Scale & Storage Backends
+aiosqlite
+asyncpg
+pgvector
+redis[hiredis]
+bcrypt
+email-validator
+# Phase 7: RAG Layer
+sentence-transformers
+openai>=1.0.0
+msgpack
+python-multipart
